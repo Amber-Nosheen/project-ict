@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savories | SweetCrumb</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body>
+  <div class="top-ribbon">
+    <div class="container ribbon-inner">
+      <div class="ribbon-status">
+        <span class="status-dot js-open-status-dot"></span>
+        <span class="js-open-status-text">Checking store status...</span>
+      </div>
+      <div>Crisp Puffs, Samosas & Tea-Time Snacks</div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">Sweet<span>Crumb</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false">Menu</button>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html" class="active">Savories</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold</a></li>
+          <li><a href="about.html">About & Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-savories">
+    <div class="container">
+      <div class="hero-savories-top">
+        <div>
+          <span class="eyebrow">Baked Savories</span>
+          <h1>Golden Pastry Layers & Crisp Tea-Time Bites.</h1>
+        </div>
+        <p class="section-sub">Flaky patties, savory danishes, and spiced samosas baked in regular batches throughout the day.</p>
+      </div>
+      <div class="hero-savories-banner">
+        <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=1300&q=80" alt="Baked savory snacks">
+        <span class="banner-floating-tag">Fresh Oven Batches Daily</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="container">
+      <div class="catalog-toolbar">
+        <div class="filter-pills">
+          <button type="button" class="filter-btn active" data-filter="All">All Savories</button>
+          <button type="button" class="filter-btn" data-filter="Baked Puffs">Baked Puffs</button>
+          <button type="button" class="filter-btn" data-filter="Tea Snacks">Tea Snacks</button>
+        </div>
+        <div class="search-box-wrap">
+          <input type="search" class="search-input" id="categorySearchInput" placeholder="Search puffs, samosas, danish...">
+        </div>
+      </div>
+
+      <div class="products-flex-grid" id="categoryProductsGrid" data-category="savories"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-col">
+        <h3>SweetCrumb</h3>
+        <p>Crisp bakery savories for meetings, family tea, and evening snacks.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Phone: +92 300 1234567</p>
+        <p><a href="about.html">About & Contact</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>SweetCrumb Bakery System</span>
+      <span>CSC-221 Frontend Project</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

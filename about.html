@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About & Contact | SweetCrumb</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body>
+  <div class="top-ribbon">
+    <div class="container ribbon-inner">
+      <div class="ribbon-status">
+        <span class="status-dot js-open-status-dot"></span>
+        <span class="js-open-status-text">Checking store status...</span>
+      </div>
+      <div>Our Story, Timings & Contact Form</div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">Sweet<span>Crumb</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false">Menu</button>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold</a></li>
+          <li><a href="about.html" class="active">About & Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-about">
+    <div class="container hero-about-flex">
+      <div class="hero-about-copy">
+        <span class="eyebrow">About SweetCrumb</span>
+        <h1>Bringing Bakery Craft & Mithai Heritage Together.</h1>
+        <p style="color: #FCE3E9; max-width: 540px;">SweetCrumb is designed to present every bakery and sweet shop category cleanly across eight connected frontend pages with instant WhatsApp ordering.</p>
+      </div>
+      <div class="live-status-box">
+        <span class="offer-label">Live Store Status</span>
+        <div class="ribbon-status" style="margin: 10px 0 6px;">
+          <span class="status-dot js-open-status-dot"></span>
+          <strong class="js-open-status-text">Checking...</strong>
+        </div>
+        <p style="font-size: 0.85rem; color: #F9DCE3;">Open daily from 9:00 AM to 11:00 PM for counter pickup and WhatsApp orders.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="container about-grid">
+      <div class="about-info-card reveal">
+        <span class="eyebrow">Shop Details</span>
+        <h2>Our Story & Location</h2>
+        <p class="section-sub">We combine patisserie baking, traditional mithai, savories, halwajat, fast food, and chilled kulfi under a single easy-to-browse storefront.</p>
+
+        <div class="info-list">
+          <div class="info-item">
+            <strong>Shop Address</strong>
+            <span>Plot 24, Main Commercial Boulevard, Karachi</span>
+          </div>
+          <div class="info-item">
+            <strong>Phone Link</strong>
+            <span><a href="tel:+923001234567" style="color: var(--brand-crimson); font-weight: 700;">+92 300 1234567</a></span>
+          </div>
+          <div class="info-item">
+            <strong>Timings</strong>
+            <span>Monday - Sunday: 9:00 AM - 11:00 PM</span>
+          </div>
+          <div class="info-item">
+            <strong>Map Link</strong>
+            <span><a href="https://maps.google.com/?q=Karachi+Bakery" target="_blank" rel="noopener noreferrer" style="color: var(--brand-crimson); font-weight: 700;">Open Location on Google Maps -></a></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card reveal">
+        <span class="eyebrow">Send a Message</span>
+        <h2>Contact Form</h2>
+        <p class="section-sub" style="margin-bottom: 20px;">Fill out your details below for custom cakes, bulk mithai boxes, or general questions.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="customerName">Your Name</label>
+            <input type="text" id="customerName" class="form-control" placeholder="Enter your full name">
+            <span class="error-msg" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone" class="form-control" placeholder="03001234567">
+            <span class="error-msg" id="phoneError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="customerMessage">Message / Order Details</label>
+            <textarea id="customerMessage" rows="4" class="form-control" placeholder="Tell us about your order or question..."></textarea>
+            <span class="error-msg" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%;">Submit Inquiry</button>
+
+          <div class="form-success-banner" id="formSuccessBanner" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-col">
+        <h3>SweetCrumb</h3>
+        <p>Multi-page frontend bakery & sweet shop website.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Store Info</h4>
+        <p>Daily: 9:00 AM - 11:00 PM</p>
+        <p>Phone: +92 300 1234567</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>SweetCrumb Bakery System</span>
+      <span>CSC-221 Frontend Project</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

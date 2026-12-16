@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cakes | SweetCrumb</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body>
+  <div class="top-ribbon">
+    <div class="container ribbon-inner">
+      <div class="ribbon-status">
+        <span class="status-dot js-open-status-dot"></span>
+        <span class="js-open-status-text">Checking store status...</span>
+      </div>
+      <div>Wedding, Custom & Birthday Cakes</div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">Sweet<span>Crumb</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false">Menu</button>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cakes.html" class="active">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold</a></li>
+          <li><a href="about.html">About & Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-cakes">
+    <div class="container hero-cakes-flex">
+      <div class="hero-cakes-text">
+        <span class="eyebrow">Cake Studio</span>
+        <h1>Tiered Weddings, Custom Designs & Birthday Classics.</h1>
+        <p class="section-sub" style="margin-bottom: 22px;">Filter by sub-section below to explore wedding centerpieces, custom fondant creations, and everyday birthday cakes.</p>
+        <a href="#cakesCatalog" class="btn-primary">Browse All Cakes</a>
+      </div>
+      <div class="hero-cakes-arch">
+        <div class="arch-frame">
+          <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=800&q=80" alt="Wedding cake showcase">
+        </div>
+        <div class="arch-frame offset">
+          <img src="https://images.unsplash.com/photo-1616541823729-00fe0aacd32c?auto=format&fit=crop&w=800&q=80" alt="Birthday cake showcase">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block" id="cakesCatalog">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="eyebrow">Sub-Sections</span>
+          <h2 class="section-title">Cakes Menu</h2>
+        </div>
+        <p class="section-sub">Choose Wedding, Custom, or Birthday to filter cakes instantly.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filter-pills">
+          <button type="button" class="filter-btn active" data-filter="All">All Cakes</button>
+          <button type="button" class="filter-btn" data-filter="Wedding">Wedding</button>
+          <button type="button" class="filter-btn" data-filter="Custom">Custom</button>
+          <button type="button" class="filter-btn" data-filter="Birthday">Birthday</button>
+        </div>
+        <div class="search-box-wrap">
+          <input type="search" class="search-input" id="categorySearchInput" placeholder="Search cakes by name or flavor...">
+        </div>
+      </div>
+
+      <div class="products-flex-grid" id="categoryProductsGrid" data-category="cakes"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-col">
+        <h3>SweetCrumb</h3>
+        <p>Handcrafted cakes for weddings, birthdays, and custom occasions.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Phone: +92 300 1234567</p>
+        <p><a href="about.html">About & Contact</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>SweetCrumb Bakery System</span>
+      <span>CSC-221 Frontend Project</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

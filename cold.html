@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cold (Kulfi & Ice Cream) | SweetCrumb</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body>
+  <div class="top-ribbon">
+    <div class="container ribbon-inner">
+      <div class="ribbon-status">
+        <span class="status-dot js-open-status-dot"></span>
+        <span class="js-open-status-text">Checking store status...</span>
+      </div>
+      <div>Matka Kulfi, Kulfi Bars & Ice Cream Tubs</div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">Sweet<span>Crumb</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false">Menu</button>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html" class="active">Cold</a></li>
+          <li><a href="about.html">About & Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-cold">
+    <div class="container">
+      <div class="hero-cold-card">
+        <div class="hero-cold-text">
+          <span class="eyebrow">Chilled Counter</span>
+          <h1>Creamy Kulfi & Artisanal Ice Cream.</h1>
+          <p class="section-sub">Enjoy rich saffron matka kulfi, roasted almond bars, and berry swirl tubs chilled to perfection.</p>
+        </div>
+        <div class="hero-cold-media">
+          <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=900&q=80" alt="Ice cream and kulfi counter">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="container">
+      <div class="catalog-toolbar">
+        <div class="filter-pills">
+          <button type="button" class="filter-btn active" data-filter="All">All Cold Items</button>
+          <button type="button" class="filter-btn" data-filter="Kulfi">Kulfi</button>
+          <button type="button" class="filter-btn" data-filter="Ice Cream">Ice Cream</button>
+        </div>
+        <div class="search-box-wrap">
+          <input type="search" class="search-input" id="categorySearchInput" placeholder="Search kulfi, gelato, almond...">
+        </div>
+      </div>
+
+      <div class="products-flex-grid" id="categoryProductsGrid" data-category="cold"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-col">
+        <h3>SweetCrumb</h3>
+        <p>Chilled kulfi and ice cream selections.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Phone: +92 300 1234567</p>
+        <p><a href="about.html">About & Contact</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>SweetCrumb Bakery System</span>
+      <span>CSC-221 Frontend Project</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

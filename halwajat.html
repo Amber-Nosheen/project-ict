@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halwajat | SweetCrumb</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body>
+  <div class="top-ribbon">
+    <div class="container ribbon-inner">
+      <div class="ribbon-status">
+        <span class="status-dot js-open-status-dot"></span>
+        <span class="js-open-status-text">Checking store status...</span>
+      </div>
+      <div>Habshi, Sohan & Seasonal Halwajat</div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">Sweet<span>Crumb</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false">Menu</button>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="halwajat.html" class="active">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold</a></li>
+          <li><a href="about.html">About & Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-halwajat">
+    <div class="container hero-halwajat-flex">
+      <div class="hero-halwajat-img">
+        <img src="https://i.pinimg.com/736x/a9/26/55/a92655c51a1d0bf126bc5ae29ed3d0c5.jpg" alt="Traditional halwajat bowl">
+      </div>
+      <div class="hero-halwajat-copy">
+        <span class="eyebrow">Slow-Cooked Classics</span>
+        <h1>Rich Halwajat with Roasted Nuts & Tradition.</h1>
+        <p>From deep caramelized habshi halwa and crisp sohan tins to warm almond gajar bowls, every recipe is slow-simmered for depth of flavor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="container">
+      <div class="catalog-toolbar">
+        <div class="filter-pills">
+          <button type="button" class="filter-btn active" data-filter="All">All Halwajat</button>
+          <button type="button" class="filter-btn" data-filter="Signature Halwa">Signature Halwa</button>
+          <button type="button" class="filter-btn" data-filter="Crisp Halwa">Crisp Halwa</button>
+          <button type="button" class="filter-btn" data-filter="Seasonal Bowl">Seasonal Bowl</button>
+        </div>
+        <div class="search-box-wrap">
+          <input type="search" class="search-input" id="categorySearchInput" placeholder="Search habshi, sohan, gajar...">
+        </div>
+      </div>
+
+      <div class="products-flex-grid" id="categoryProductsGrid" data-category="halwajat"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-col">
+        <h3>SweetCrumb</h3>
+        <p>Traditional halwajat boxes and seasonal bowls.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Phone: +92 300 1234567</p>
+        <p><a href="about.html">About & Contact</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>SweetCrumb Bakery System</span>
+      <span>CSC-221 Frontend Project</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

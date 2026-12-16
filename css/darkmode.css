@@ -1,0 +1,50 @@
+body.dark-mode {
+  --bg-main: #140A0D;
+  --bg-surface: #211116;
+  --bg-tint: #331820;
+  --text-primary: #FAF0F3;
+  --text-secondary: #C8AEB5;
+  --border-light: rgba(244, 143, 166, 0.18);
+  --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-hover: 0 20px 44px rgba(0, 0, 0, 0.65);
+}
+
+body.dark-mode .navbar {
+  background: rgba(25, 12, 16, 0.92);
+}
+
+body.dark-mode .brand-logo span {
+  color: #FAF0F3;
+}
+
+body.dark-mode .hero-cakes {
+  background: radial-gradient(circle at top center, #33151E 0%, #140A0D 72%);
+}
+
+body.dark-mode .hero-sweets {
+  background: linear-gradient(125deg, #5C0B1B 0%, #991630 55%, #140A0D 55.3%, #140A0D 100%);
+}
+
+body.dark-mode .hero-sweets-card {
+  background: #211116;
+}
+
+body.dark-mode .hero-fastfood {
+  background: linear-gradient(180deg, #2A131A 0%, #140A0D 100%);
+}
+
+body.dark-mode .hero-cold {
+  background: linear-gradient(135deg, #241016 0%, #341620 50%, #1E1326 100%);
+}
+
+body.dark-mode .hero-cold-card {
+  background: rgba(33, 17, 22, 0.85);
+  border-color: rgba(244, 143, 166, 0.22);
+}
+
+body.dark-mode .card-price-tag,
+body.dark-mode .tile-count,
+body.dark-mode .banner-floating-tag {
+  background: rgba(33, 17, 22, 0.95);
+  color: #FAF0F3;
+}

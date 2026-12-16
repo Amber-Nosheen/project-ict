@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SweetCrumb | Bakery, Mithai & Cafe</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body>
+  <div class="top-ribbon">
+    <div class="container ribbon-inner">
+      <div class="ribbon-status">
+        <span class="status-dot js-open-status-dot"></span>
+        <span class="js-open-status-text">Checking store status...</span>
+      </div>
+      <div>SweetCrumb Artisanal Bakery & Sweet Shop</div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">Sweet<span>Crumb</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false">Menu</button>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold</a></li>
+          <li><a href="about.html">About & Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-home">
+    <div class="hero-slides" aria-hidden="true">
+      <div class="hero-slide active" style="background-image: url('https://i.pinimg.com/736x/41/ea/e4/41eae4cb6e7bc82c82b423c6cf8746dd.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('https://i.pinimg.com/1200x/f3/94/7a/f3947a9b048ae9951675be41b9ca010c.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1400&q=80');"></div>
+    </div>
+
+    <div class="container hero-home-inner">
+      <div class="hero-home-copy">
+        <span class="greeting-pill" id="timeGreeting">Welcome to SweetCrumb</span>
+        <h1>Baked Fresh, Crafted for Every Celebration.</h1>
+        <p>Explore celebration cakes, festive mithai, crisp tea-time savories, slow-cooked halwajat, cafe fast food, and chilled kulfi in one place.</p>
+        <div class="hero-cta-group">
+          <a href="#categoriesSection" class="btn-primary">Browse Categories</a>
+          <a href="cakes.html" class="btn-outline">Explore Cakes</a>
+        </div>
+        <div class="slider-dots" aria-label="Slideshow controls">
+          <button type="button" class="slider-dot active" aria-label="Slide 1"></button>
+          <button type="button" class="slider-dot" aria-label="Slide 2"></button>
+          <button type="button" class="slider-dot" aria-label="Slide 3"></button>
+        </div>
+      </div>
+
+      <aside class="offer-glass-card" aria-label="Daily Offer Timer">
+        <span class="offer-label">Daily House Special</span>
+        <h3>Evening Treat Window</h3>
+        <p>Freshly pulled puffs, mithai boxes, and celebration cakes ready for quick WhatsApp orders.</p>
+        <div class="timer-flex">
+          <div class="timer-box">
+            <span id="timerHours">05</span>
+            <small>Hours</small>
+          </div>
+          <div class="timer-box">
+            <span id="timerMinutes">42</span>
+            <small>Minutes</small>
+          </div>
+          <div class="timer-box">
+            <span id="timerSeconds">19</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+        <a href="about.html" class="btn-primary" style="width: 100%;">Store Timings & Contact</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section-block" id="categoriesSection">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="eyebrow">Curated Departments</span>
+          <h2 class="section-title">Shop by Category</h2>
+        </div>
+        <p class="section-sub">Select any department below to view sub-sections, filter items, and order directly on WhatsApp.</p>
+      </div>
+      <div class="category-flex-grid" id="categoryTilesContainer"></div>
+    </div>
+  </section>
+
+  <section class="section-block" style="padding-top: 16px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="eyebrow">Customer Favorites</span>
+          <h2 class="section-title">Popular Items</h2>
+        </div>
+        <p class="section-sub">Most requested cakes, sweets, savories, and chilled treats from the SweetCrumb counter.</p>
+      </div>
+      <div class="products-flex-grid" id="popularProductsContainer"></div>
+    </div>
+  </section>
+
+  <section class="section-block" style="padding-top: 12px;">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-info-card">
+          <span class="eyebrow">Quick Contact</span>
+          <h3>Visit or Order Direct</h3>
+          <p class="section-sub">Have a custom cake request or event box inquiry? Reach out directly or visit our counter.</p>
+          <div class="info-list">
+            <div class="info-item">
+              <strong>Address</strong>
+              <span>Main Shahrah-e-Faisal & Gulshan Bakery Avenue, Karachi</span>
+            </div>
+            <div class="info-item">
+              <strong>Phone & WhatsApp</strong>
+              <span><a href="tel:+923001234567">+92 300 1234567</a></span>
+            </div>
+            <div class="info-item">
+              <strong>Opening Hours</strong>
+              <span>Daily: 9:00 AM - 11:00 PM</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-card">
+          <span class="eyebrow">Instant Note</span>
+          <h3>Planning an Event or Custom Order?</h3>
+          <p class="section-sub" style="margin-bottom: 22px;">Head over to our full About & Contact page for map directions, store story, and validated inquiry form.</p>
+          <div class="hero-cta-group">
+            <a href="about.html" class="btn-primary">Open About & Contact</a>
+            <a href="sweets.html" class="btn-outline">View Mithai Menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-col">
+        <h3>SweetCrumb</h3>
+        <p>Multi-category bakery, traditional sweet shop, and cafe menu crafted with care.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="cakes.html">Cakes</a></li>
+          <li><a href="sweets.html">Traditional Sweets</a></li>
+          <li><a href="savories.html">Savories</a></li>
+          <li><a href="halwajat.html">Halwajat</a></li>
+          <li><a href="fastfood.html">Fast Food</a></li>
+          <li><a href="cold.html">Cold (Kulfi & Ice Cream)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Store Info</h4>
+        <p>Daily: 9:00 AM - 11:00 PM</p>
+        <p>Phone: +92 300 1234567</p>
+        <p><a href="about.html">About & Contact Page</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>SweetCrumb Bakery System</span>
+      <span>Frontend Project - HTML, CSS & JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/timer.js"></script>
+</body>
+</html>
